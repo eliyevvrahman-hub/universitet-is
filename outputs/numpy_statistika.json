@@ -1,0 +1,130 @@
+{
+  "tesviri": {
+    "semester_score": {
+      "n": 23613,
+      "orta": 36.27484860034727,
+      "median": 36.0,
+      "std": 5.966087431932058,
+      "variasiya_%": 16.446898228749443,
+      "min": 13.0,
+      "q1": 32.0,
+      "q3": 40.0,
+      "max": 50.0,
+      "asimmetriya": -0.05551551484195542
+    },
+    "exam_score": {
+      "n": 23613,
+      "orta": 32.43590395121331,
+      "median": 32.0,
+      "std": 9.321329637085505,
+      "variasiya_%": 28.737690341868294,
+      "min": 0.0,
+      "q1": 26.0,
+      "q3": 39.0,
+      "max": 50.0,
+      "asimmetriya": -0.13993847681505053
+    },
+    "total_score": {
+      "n": 23613,
+      "orta": 68.71075255156057,
+      "median": 69.0,
+      "std": 14.030596331006656,
+      "variasiya_%": 20.41979720783598,
+      "min": 15.0,
+      "q1": 59.0,
+      "q3": 78.0,
+      "max": 100.0,
+      "asimmetriya": -0.08205224902196963
+    },
+    "absence_pct": {
+      "n": 23613,
+      "orta": 7.827264642358023,
+      "median": 7.1,
+      "std": 4.699549824278337,
+      "variasiya_%": 60.04076825058724,
+      "min": 0.0,
+      "q1": 4.5,
+      "q3": 10.5,
+      "max": 25.0,
+      "asimmetriya": 0.8498658073736745
+    }
+  },
+  "korrelyasiya": {
+    "semester_score": {
+      "semester_score": 1.0,
+      "exam_score": 0.6687084175481736,
+      "total_score": 0.8694811492817803,
+      "absence_pct": -0.39360128947105777
+    },
+    "exam_score": {
+      "semester_score": 0.6687084175481736,
+      "exam_score": 1.0,
+      "total_score": 0.9487054012972104,
+      "absence_pct": -0.33936446617908966
+    },
+    "total_score": {
+      "semester_score": 0.8694811492817803,
+      "exam_score": 0.9487054012972104,
+      "total_score": 1.0,
+      "absence_pct": -0.3928263370028078
+    },
+    "absence_pct": {
+      "semester_score": -0.39360128947105777,
+      "exam_score": -0.33936446617908966,
+      "total_score": -0.39282633700280783,
+      "absence_pct": 1.0
+    }
+  },
+  "fakulte_UOMG": {
+    "Energetika və avtomatika": {
+      "telebe": 200,
+      "orta_UOMG": 68.4544,
+      "ci_asagi": 66.98265250000001,
+      "ci_yuxari": 69.950275
+    },
+    "Kimya texnologiyası və ekologiya": {
+      "telebe": 200,
+      "orta_UOMG": 69.71865,
+      "ci_asagi": 68.2409325,
+      "ci_yuxari": 71.0696575
+    },
+    "Mexanika və maşınqayırma": {
+      "telebe": 200,
+      "orta_UOMG": 63.31415000000001,
+      "ci_asagi": 61.8329,
+      "ci_yuxari": 64.84987625
+    },
+    "İnformasiya texnologiyaları və kibertəhlükəsizlik": {
+      "telebe": 200,
+      "orta_UOMG": 71.5782,
+      "ci_asagi": 70.1374575,
+      "ci_yuxari": 73.06191375
+    },
+    "İnşaat mühəndisliyi": {
+      "telebe": 200,
+      "orta_UOMG": 67.32395,
+      "ci_asagi": 65.93281875,
+      "ci_yuxari": 68.63867624999999
+    },
+    "İqtisadiyyat və menecment": {
+      "telebe": 200,
+      "orta_UOMG": 71.16275,
+      "ci_asagi": 69.66886124999999,
+      "ci_yuxari": 72.6627825
+    }
+  },
+  "eta2_fakulte_UOMG": 0.0636968238825097,
+  "eta2_fenn_bal": 0.1825544196229311,
+  "UOMG": {
+    "n": 1200,
+    "orta": 68.59201666666668,
+    "median": 68.78,
+    "std": 11.008652004166825,
+    "variasiya_%": 16.049465432201885,
+    "min": 33.03,
+    "q1": 60.8,
+    "q3": 75.85,
+    "max": 98.17,
+    "asimmetriya": -0.06200316014059999
+  }
+}

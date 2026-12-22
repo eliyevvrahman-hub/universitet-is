@@ -3,7 +3,7 @@
 Tələbə, müəllim, fakültə, fənn və qiymət məlumatlarını müxtəlif formatlı fayllardan toplayan, təmizləyən, PostgreSQL-ə yükləyən və təhlil edən ETL layihəsi.
 
 **Fənn:** Praktikum: Python ilə data mühəndisliyi
-**Müəllif:** Dinar Quluzadə
+**Müəllif:** Əliyev Rəhman
 
 ![ETL axını](docs/etl_axini.png)
 

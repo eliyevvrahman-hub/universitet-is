@@ -1,0 +1,994 @@
+{
+ "muellimler": [
+  {
+   "muellim_id": "T001",
+   "ad": "Samir",
+   "soyad": "Ağayev",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ITK"
+   },
+   "ise_qebul_ili": 1992
+  },
+  {
+   "muellim_id": "T002",
+   "ad": "Zəhra",
+   "soyad": "Babayeva",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "ITK"
+   },
+   "ise_qebul_ili": 2014
+  },
+  {
+   "muellim_id": "T003",
+   "ad": "Hüseyn",
+   "soyad": "Səfərov",
+   "vezife": "professor",
+   "elmi_derece": "elmlər doktoru",
+   "fakulte": {
+    "kod": "ITK"
+   },
+   "ise_qebul_ili": 2006
+  },
+  {
+   "muellim_id": "T004",
+   "ad": "Nicat",
+   "soyad": "Kərimov",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ITK"
+   },
+   "ise_qebul_ili": 2016
+  },
+  {
+   "muellim_id": "T005",
+   "ad": "Günel",
+   "soyad": "Cəfərova",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ITK"
+   },
+   "ise_qebul_ili": 2018
+  },
+  {
+   "muellim_id": "T006",
+   "ad": "Murad",
+   "soyad": "Hüseynov",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ITK"
+   },
+   "ise_qebul_ili": 2014
+  },
+  {
+   "muellim_id": "T007",
+   "ad": "Nərmin",
+   "soyad": "Ağayeva",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "ITK"
+   },
+   "ise_qebul_ili": 2011
+  },
+  {
+   "muellim_id": "T008",
+   "ad": "Könül",
+   "soyad": "Səfərova",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ITK"
+   },
+   "ise_qebul_ili": 1991
+  },
+  {
+   "muellim_id": "T009",
+   "ad": "Fatimə",
+   "soyad": "Babayeva",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "ITK"
+   },
+   "ise_qebul_ili": 2001
+  },
+  {
+   "muellim_id": "T010",
+   "ad": "İradə",
+   "soyad": "Məmmədova",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ITK"
+   },
+   "ise_qebul_ili": 2005
+  },
+  {
+   "muellim_id": "T011",
+   "ad": "Zəhra",
+   "soyad": "Səfərova",
+   "vezife": "professor",
+   "elmi_derece": "elmlər doktoru",
+   "fakulte": {
+    "kod": "ITK"
+   },
+   "ise_qebul_ili": 2000
+  },
+  {
+   "muellim_id": "T012",
+   "ad": "Tural",
+   "soyad": "Hüseynov",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ITK"
+   },
+   "ise_qebul_ili": 2016
+  },
+  {
+   "muellim_id": "T013",
+   "ad": "İlqar",
+   "soyad": "Vəliyev",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ITK"
+   },
+   "ise_qebul_ili": 2003
+  },
+  {
+   "muellim_id": "T014",
+   "ad": "Jalə",
+   "soyad": "Quliyeva",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ITK"
+   },
+   "ise_qebul_ili": 2011
+  },
+  {
+   "muellim_id": "T015",
+   "ad": "Jalə",
+   "soyad": "Əliyeva",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ITK"
+   },
+   "ise_qebul_ili": 2015
+  },
+  {
+   "muellim_id": "T016",
+   "ad": "İlqar",
+   "soyad": "İsmayılov",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "ENE"
+   },
+   "ise_qebul_ili": 2014
+  },
+  {
+   "muellim_id": "T017",
+   "ad": "Aysel",
+   "soyad": "Həsənova",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ENE"
+   },
+   "ise_qebul_ili": 1997
+  },
+  {
+   "muellim_id": "T018",
+   "ad": "Elvin",
+   "soyad": "Ağayev",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ENE"
+   },
+   "ise_qebul_ili": 2008
+  },
+  {
+   "muellim_id": "T019",
+   "ad": "Emin",
+   "soyad": "Cəfərov",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ENE"
+   },
+   "ise_qebul_ili": 1992
+  },
+  {
+   "muellim_id": "T020",
+   "ad": "Aynur",
+   "soyad": "Abbasova",
+   "vezife": "professor",
+   "elmi_derece": "elmlər doktoru",
+   "fakulte": {
+    "kod": "ENE"
+   },
+   "ise_qebul_ili": 2003
+  },
+  {
+   "muellim_id": "T021",
+   "ad": "İradə",
+   "soyad": "Ağayeva",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ENE"
+   },
+   "ise_qebul_ili": 1991
+  },
+  {
+   "muellim_id": "T022",
+   "ad": "Aytac",
+   "soyad": "Qasımova",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ENE"
+   },
+   "ise_qebul_ili": 1999
+  },
+  {
+   "muellim_id": "T023",
+   "ad": "Fərid",
+   "soyad": "Orucov",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ENE"
+   },
+   "ise_qebul_ili": 2021
+  },
+  {
+   "muellim_id": "T024",
+   "ad": "Zəhra",
+   "soyad": "Abbasova",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "ENE"
+   },
+   "ise_qebul_ili": 1995
+  },
+  {
+   "muellim_id": "T025",
+   "ad": "Könül",
+   "soyad": "Babayeva",
+   "vezife": "professor",
+   "elmi_derece": "elmlər doktoru",
+   "fakulte": {
+    "kod": "ENE"
+   },
+   "ise_qebul_ili": 2012
+  },
+  {
+   "muellim_id": "T026",
+   "ad": "Ülviyyə",
+   "soyad": "Qasımova",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ENE"
+   },
+   "ise_qebul_ili": 1994
+  },
+  {
+   "muellim_id": "T027",
+   "ad": "Rəşad",
+   "soyad": "Rzayev",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ENE"
+   },
+   "ise_qebul_ili": 1997
+  },
+  {
+   "muellim_id": "T028",
+   "ad": "Kamran",
+   "soyad": "Şirinov",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "ENE"
+   },
+   "ise_qebul_ili": 1992
+  },
+  {
+   "muellim_id": "T029",
+   "ad": "Fidan",
+   "soyad": "Qasımova",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "ENE"
+   },
+   "ise_qebul_ili": 2005
+  },
+  {
+   "muellim_id": "T030",
+   "ad": "Zəhra",
+   "soyad": "İsmayılova",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "ENE"
+   },
+   "ise_qebul_ili": 2014
+  },
+  {
+   "muellim_id": "T031",
+   "ad": "Cavid",
+   "soyad": "İsmayılov",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "MEX"
+   },
+   "ise_qebul_ili": 1992
+  },
+  {
+   "muellim_id": "T032",
+   "ad": "Murad",
+   "soyad": "Babayev",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "MEX"
+   },
+   "ise_qebul_ili": 1996
+  },
+  {
+   "muellim_id": "T033",
+   "ad": "Səbinə",
+   "soyad": "Hüseynova",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "MEX"
+   },
+   "ise_qebul_ili": 2004
+  },
+  {
+   "muellim_id": "T034",
+   "ad": "Ayxan",
+   "soyad": "Nəbiyev",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "MEX"
+   },
+   "ise_qebul_ili": 2003
+  },
+  {
+   "muellim_id": "T035",
+   "ad": "Murad",
+   "soyad": "İbrahimov",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "MEX"
+   },
+   "ise_qebul_ili": 2010
+  },
+  {
+   "muellim_id": "T036",
+   "ad": "Günel",
+   "soyad": "Hüseynova",
+   "vezife": "professor",
+   "elmi_derece": "elmlər doktoru",
+   "fakulte": {
+    "kod": "MEX"
+   },
+   "ise_qebul_ili": 2005
+  },
+  {
+   "muellim_id": "T037",
+   "ad": "Zəhra",
+   "soyad": "Həsənova",
+   "vezife": "professor",
+   "elmi_derece": "elmlər doktoru",
+   "fakulte": {
+    "kod": "MEX"
+   },
+   "ise_qebul_ili": 1995
+  },
+  {
+   "muellim_id": "T038",
+   "ad": "Aynur",
+   "soyad": "Şirinova",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "MEX"
+   },
+   "ise_qebul_ili": 2008
+  },
+  {
+   "muellim_id": "T039",
+   "ad": "Sevinc",
+   "soyad": "Əliyeva",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "MEX"
+   },
+   "ise_qebul_ili": 1994
+  },
+  {
+   "muellim_id": "T040",
+   "ad": "İradə",
+   "soyad": "Məmmədova",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "MEX"
+   },
+   "ise_qebul_ili": 1992
+  },
+  {
+   "muellim_id": "T041",
+   "ad": "Nərmin",
+   "soyad": "Qasımova",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "MEX"
+   },
+   "ise_qebul_ili": 1995
+  },
+  {
+   "muellim_id": "T042",
+   "ad": "Aynur",
+   "soyad": "Şirinova",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "MEX"
+   },
+   "ise_qebul_ili": 2000
+  },
+  {
+   "muellim_id": "T043",
+   "ad": "Orxan",
+   "soyad": "Əliyev",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "MEX"
+   },
+   "ise_qebul_ili": 2001
+  },
+  {
+   "muellim_id": "T044",
+   "ad": "Hüseyn",
+   "soyad": "Abbasov",
+   "vezife": "professor",
+   "elmi_derece": "elmlər doktoru",
+   "fakulte": {
+    "kod": "MEX"
+   },
+   "ise_qebul_ili": 2007
+  },
+  {
+   "muellim_id": "T045",
+   "ad": "Leyla",
+   "soyad": "İsmayılova",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "MEX"
+   },
+   "ise_qebul_ili": 1997
+  },
+  {
+   "muellim_id": "T046",
+   "ad": "Ramil",
+   "soyad": "Abbasov",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "INS"
+   },
+   "ise_qebul_ili": 1993
+  },
+  {
+   "muellim_id": "T047",
+   "ad": "Tural",
+   "soyad": "Əliyev",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "INS"
+   },
+   "ise_qebul_ili": 1994
+  },
+  {
+   "muellim_id": "T048",
+   "ad": "Aynur",
+   "soyad": "Səfərova",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "INS"
+   },
+   "ise_qebul_ili": 2015
+  },
+  {
+   "muellim_id": "T049",
+   "ad": "İlahə",
+   "soyad": "İsmayılova",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "INS"
+   },
+   "ise_qebul_ili": 2009
+  },
+  {
+   "muellim_id": "T050",
+   "ad": "Səbinə",
+   "soyad": "Hüseynova",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "INS"
+   },
+   "ise_qebul_ili": 1995
+  },
+  {
+   "muellim_id": "T051",
+   "ad": "İradə",
+   "soyad": "Şirinova",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "INS"
+   },
+   "ise_qebul_ili": 1994
+  },
+  {
+   "muellim_id": "T052",
+   "ad": "Ayxan",
+   "soyad": "Quliyev",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "INS"
+   },
+   "ise_qebul_ili": 2018
+  },
+  {
+   "muellim_id": "T053",
+   "ad": "Əli",
+   "soyad": "Orucov",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "INS"
+   },
+   "ise_qebul_ili": 2000
+  },
+  {
+   "muellim_id": "T054",
+   "ad": "Zəhra",
+   "soyad": "Babayeva",
+   "vezife": "professor",
+   "elmi_derece": "elmlər doktoru",
+   "fakulte": {
+    "kod": "INS"
+   },
+   "ise_qebul_ili": 2013
+  },
+  {
+   "muellim_id": "T055",
+   "ad": "Fatimə",
+   "soyad": "Quliyeva",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "INS"
+   },
+   "ise_qebul_ili": 1991
+  },
+  {
+   "muellim_id": "T056",
+   "ad": "Elvin",
+   "soyad": "Babayev",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "INS"
+   },
+   "ise_qebul_ili": 1995
+  },
+  {
+   "muellim_id": "T057",
+   "ad": "Əli",
+   "soyad": "Hüseynov",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "INS"
+   },
+   "ise_qebul_ili": 1998
+  },
+  {
+   "muellim_id": "T058",
+   "ad": "Kamran",
+   "soyad": "Səfərov",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "INS"
+   },
+   "ise_qebul_ili": 2006
+  },
+  {
+   "muellim_id": "T059",
+   "ad": "Nigar",
+   "soyad": "Quliyeva",
+   "vezife": "professor",
+   "elmi_derece": "elmlər doktoru",
+   "fakulte": {
+    "kod": "INS"
+   },
+   "ise_qebul_ili": 1998
+  },
+  {
+   "muellim_id": "T060",
+   "ad": "Elvin",
+   "soyad": "İsmayılov",
+   "vezife": "professor",
+   "elmi_derece": "elmlər doktoru",
+   "fakulte": {
+    "kod": "INS"
+   },
+   "ise_qebul_ili": 2006
+  },
+  {
+   "muellim_id": "T061",
+   "ad": "Samir",
+   "soyad": "Hüseynov",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "IQT"
+   },
+   "ise_qebul_ili": 2017
+  },
+  {
+   "muellim_id": "T062",
+   "ad": "Hüseyn",
+   "soyad": "Vəliyev",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "IQT"
+   },
+   "ise_qebul_ili": 1994
+  },
+  {
+   "muellim_id": "T063",
+   "ad": "Günel",
+   "soyad": "Rzayeva",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "IQT"
+   },
+   "ise_qebul_ili": 2021
+  },
+  {
+   "muellim_id": "T064",
+   "ad": "Lalə",
+   "soyad": "Abbasova",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "IQT"
+   },
+   "ise_qebul_ili": 2020
+  },
+  {
+   "muellim_id": "T065",
+   "ad": "Ülviyyə",
+   "soyad": "Əliyeva",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "IQT"
+   },
+   "ise_qebul_ili": 2009
+  },
+  {
+   "muellim_id": "T066",
+   "ad": "Emin",
+   "soyad": "Babayev",
+   "vezife": "professor",
+   "elmi_derece": "elmlər doktoru",
+   "fakulte": {
+    "kod": "IQT"
+   },
+   "ise_qebul_ili": 1994
+  },
+  {
+   "muellim_id": "T067",
+   "ad": "Nigar",
+   "soyad": "Cəfərova",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "IQT"
+   },
+   "ise_qebul_ili": 1995
+  },
+  {
+   "muellim_id": "T068",
+   "ad": "İsmayıl",
+   "soyad": "İbrahimov",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "IQT"
+   },
+   "ise_qebul_ili": 2015
+  },
+  {
+   "muellim_id": "T069",
+   "ad": "Sevinc",
+   "soyad": "Vəliyeva",
+   "vezife": "professor",
+   "elmi_derece": "elmlər doktoru",
+   "fakulte": {
+    "kod": "IQT"
+   },
+   "ise_qebul_ili": 1998
+  },
+  {
+   "muellim_id": "T070",
+   "ad": "Könül",
+   "soyad": "Orucova",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "IQT"
+   },
+   "ise_qebul_ili": 2009
+  },
+  {
+   "muellim_id": "T071",
+   "ad": "Orxan",
+   "soyad": "Kərimov",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "IQT"
+   },
+   "ise_qebul_ili": 1993
+  },
+  {
+   "muellim_id": "T072",
+   "ad": "Fidan",
+   "soyad": "Şirinova",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "IQT"
+   },
+   "ise_qebul_ili": 2017
+  },
+  {
+   "muellim_id": "T073",
+   "ad": "Sevinc",
+   "soyad": "Quliyeva",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "IQT"
+   },
+   "ise_qebul_ili": 2021
+  },
+  {
+   "muellim_id": "T074",
+   "ad": "Cavid",
+   "soyad": "Ağayev",
+   "vezife": "professor",
+   "elmi_derece": "elmlər doktoru",
+   "fakulte": {
+    "kod": "IQT"
+   },
+   "ise_qebul_ili": 1992
+  },
+  {
+   "muellim_id": "T075",
+   "ad": "Rəşad",
+   "soyad": "Vəliyev",
+   "vezife": "professor",
+   "elmi_derece": "elmlər doktoru",
+   "fakulte": {
+    "kod": "IQT"
+   },
+   "ise_qebul_ili": 2000
+  },
+  {
+   "muellim_id": "T076",
+   "ad": "Lalə",
+   "soyad": "Cəfərova",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "KIM"
+   },
+   "ise_qebul_ili": 1995
+  },
+  {
+   "muellim_id": "T077",
+   "ad": "Ülviyyə",
+   "soyad": "Həsənova",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "KIM"
+   },
+   "ise_qebul_ili": 2007
+  },
+  {
+   "muellim_id": "T078",
+   "ad": "Aysel",
+   "soyad": "Vəliyeva",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "KIM"
+   },
+   "ise_qebul_ili": 1991
+  },
+  {
+   "muellim_id": "T079",
+   "ad": "Hüseyn",
+   "soyad": "Rzayev",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "KIM"
+   },
+   "ise_qebul_ili": 2016
+  },
+  {
+   "muellim_id": "T080",
+   "ad": "Kamran",
+   "soyad": "Orucov",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "KIM"
+   },
+   "ise_qebul_ili": 2017
+  },
+  {
+   "muellim_id": "T081",
+   "ad": "Məryəm",
+   "soyad": "Quliyeva",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "KIM"
+   },
+   "ise_qebul_ili": 1997
+  },
+  {
+   "muellim_id": "T082",
+   "ad": "Tural",
+   "soyad": "İsmayılov",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "KIM"
+   },
+   "ise_qebul_ili": 1991
+  },
+  {
+   "muellim_id": "T083",
+   "ad": "Məryəm",
+   "soyad": "Həsənova",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "KIM"
+   },
+   "ise_qebul_ili": 1992
+  },
+  {
+   "muellim_id": "T084",
+   "ad": "Jalə",
+   "soyad": "Nəbiyeva",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "KIM"
+   },
+   "ise_qebul_ili": 1993
+  },
+  {
+   "muellim_id": "T085",
+   "ad": "Tural",
+   "soyad": "Şirinov",
+   "vezife": "müəllim",
+   "elmi_derece": "elmi dərəcəsi yoxdur",
+   "fakulte": {
+    "kod": "KIM"
+   },
+   "ise_qebul_ili": 2000
+  },
+  {
+   "muellim_id": "T086",
+   "ad": "Hüseyn",
+   "soyad": "İbrahimov",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "KIM"
+   },
+   "ise_qebul_ili": 2014
+  },
+  {
+   "muellim_id": "T087",
+   "ad": "Lalə",
+   "soyad": "Mustafayeva",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "KIM"
+   },
+   "ise_qebul_ili": 2020
+  },
+  {
+   "muellim_id": "T088",
+   "ad": "Məryəm",
+   "soyad": "Nəbiyeva",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "KIM"
+   },
+   "ise_qebul_ili": 2010
+  },
+  {
+   "muellim_id": "T089",
+   "ad": "Nərmin",
+   "soyad": "Səfərova",
+   "vezife": "professor",
+   "elmi_derece": "elmlər doktoru",
+   "fakulte": {
+    "kod": "KIM"
+   },
+   "ise_qebul_ili": 1995
+  },
+  {
+   "muellim_id": "T090",
+   "ad": "Nərmin",
+   "soyad": "Mustafayeva",
+   "vezife": "dosent",
+   "elmi_derece": "fəlsəfə doktoru",
+   "fakulte": {
+    "kod": "KIM"
+   },
+   "ise_qebul_ili": 2001
+  }
+ ]
+}

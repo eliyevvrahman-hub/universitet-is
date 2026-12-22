@@ -10,7 +10,7 @@
       "q1": 32.0,
       "q3": 40.0,
       "max": 50.0,
-      "asimmetriya": -0.05551551484195542
+      "asimmetriya": -0.05551551484195537
     },
     "exam_score": {
       "n": 23613,
@@ -51,27 +51,27 @@
   },
   "korrelyasiya": {
     "semester_score": {
-      "semester_score": 1.0,
-      "exam_score": 0.6687084175481736,
-      "total_score": 0.8694811492817803,
-      "absence_pct": -0.39360128947105777
+      "semester_score": 0.9999999999999999,
+      "exam_score": 0.6687084175481733,
+      "total_score": 0.86948114928178,
+      "absence_pct": -0.3936012894710577
     },
     "exam_score": {
-      "semester_score": 0.6687084175481736,
+      "semester_score": 0.6687084175481733,
       "exam_score": 1.0,
-      "total_score": 0.9487054012972104,
-      "absence_pct": -0.33936446617908966
+      "total_score": 0.9487054012972106,
+      "absence_pct": -0.3393644661790894
     },
     "total_score": {
-      "semester_score": 0.8694811492817803,
-      "exam_score": 0.9487054012972104,
+      "semester_score": 0.8694811492817801,
+      "exam_score": 0.9487054012972106,
       "total_score": 1.0,
-      "absence_pct": -0.3928263370028078
+      "absence_pct": -0.3928263370028077
     },
     "absence_pct": {
-      "semester_score": -0.39360128947105777,
-      "exam_score": -0.33936446617908966,
-      "total_score": -0.39282633700280783,
+      "semester_score": -0.3936012894710577,
+      "exam_score": -0.3393644661790894,
+      "total_score": -0.3928263370028077,
       "absence_pct": 1.0
     }
   },
